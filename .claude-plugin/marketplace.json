@@ -1,0 +1,5 @@
+{
+  "name": "local-mods",
+  "owner": { "name": "Exon833" },
+  "plugins": [{ "name": "usage-pace", "source": "./" }]
+}

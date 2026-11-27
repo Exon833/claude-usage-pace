@@ -1,0 +1,1 @@
+{ "name": "usage-pace", "version": "0.1.0", "description": "Band above the prompt showing 5-hour and weekly usage against the refill pace", "types": "./types/index.d.ts" }
