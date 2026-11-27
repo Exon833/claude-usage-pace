@@ -38,3 +38,7 @@ In the desktop app, where `/plugin` does not run: click + next to the prompt box
 - `GLIDE_MS` sets how long a bar takes to glide to a new reading.
 
 Run the tests with `claude plugin test .`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
